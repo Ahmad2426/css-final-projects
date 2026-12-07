@@ -1,0 +1,100 @@
+/* ==========================================================================
+   1. RESET (ریست اولیه و باکس مدل)
+   1. RESET (Initial Reset and Box Model)
+   1. RESET (Grundlegender Reset und Box-Modell)
+   1. إعادة الضبط (إعادة الضبط الأولية ونموذج الصندوق)
+   ========================================================================== */
+
+/* ==========================================================================
+   2. VARIABLES & THEMES (متغیرها و ۵ تم تمام‌صفحه)
+   2. VARIABLES & THEMES (Variables and 5 Full-Page Themes)
+   2. VARIABLEN & DESIGNS (Variablen und 5 Vollbild-Designs)
+   2. المتغيرات والسمات (المتغيرات و5 سمات لكامل الصفحة)
+   ========================================================================== */
+
+/* تم ۱: تاریک (پیش‌فرض) */
+/* Theme 1: Dark (Default) */
+/* Design 1: Dunkel (Standard) */
+/* السمة 1: داكنة (افتراضية) */
+
+/* تم ۲: روشن */
+/* Theme 2: Light */
+/* Design 2: Hell */
+/* السمة 2: فاتحة */
+
+/* تم ۳: بنفش */
+/* Theme 3: Purple */
+/* Design 3: Lila */
+/* السمة 3: بنفسجية */
+
+/* تم ۴: سرخ */
+/* Theme 4: Red */
+/* Design 4: Rot */
+/* السمة 4: حمراء */
+
+/* تم ۵: بادنجانی */
+/* Theme 5: Eggplant */
+/* Design 5: Aubergine */
+/* السمة 5: باذنجانية */
+
+/* ==========================================================================
+   3. LANGUAGE SWITCHING PURE CSS (۴ زبان: FA, EN, DE, AR)
+   3. LANGUAGE SWITCHING PURE CSS (4 Languages: FA, EN, DE, AR)
+   3. SPRACHUMSCHALTUNG NUR MIT CSS (4 Sprachen: FA, EN, DE, AR)
+   3. تبديل اللغة باستخدام CSS فقط (4 لغات: FA, EN, DE, AR)
+   ========================================================================== */
+
+/* حالت پیش‌فرض یا وقتی FA انتخاب شده: فارسی (RTL) */
+/* Default state or when FA is selected: Persian (RTL) */
+/* Standardzustand oder wenn FA ausgewählt ist: Persisch (RTL) */
+/* الحالة الافتراضية أو عند اختيار FA: الفارسية (من اليمين إلى اليسار) */
+
+/* وقتی EN انتخاب شده: انگلیسی (LTR) */
+/* When EN is selected: English (LTR) */
+/* Wenn EN ausgewählt ist: Englisch (LTR) */
+/* عند اختيار EN: الإنجليزية (من اليسار إلى اليمين) */
+
+/* وقتی DE انتخاب شده: آلمانی (LTR) */
+/* When DE is selected: German (LTR) */
+/* Wenn DE ausgewählt ist: Deutsch (LTR) */
+/* عند اختيار DE: الألمانية (من اليسار إلى اليمين) */
+
+/* وقتی AR انتخاب شده: عربی (RTL) */
+/* When AR is selected: Arabic (RTL) */
+/* Wenn AR ausgewählt ist: Arabisch (RTL) */
+/* عند اختيار AR: العربية (من اليمين إلى اليسار) */
+
+/* ==========================================================================
+   4. UTILITY CLASSES (کلاس‌های کمکی)
+   4. UTILITY CLASSES (Helper Classes)
+   4. HILFSKLASSEN (Hilfsklassen)
+   4. الأصناف المساعدة (الفئات المساعدة)
+   ========================================================================== */
+
+/* ==========================================================================
+   5. GENERAL STYLES (استایل‌های عمومی)
+   5. GENERAL STYLES (General Styles)
+   5. ALLGEMEINE STILE (Allgemeine Formatierungen)
+   5. الأنماط العامة (التنسيقات العامة)
+   ========================================================================== */
+
+/* ==========================================================================
+   6. BLOCKS / ELEMENTS / MODIFIERS (BEM)
+   6. BLOCKS / ELEMENTS / MODIFIERS (BEM)
+   6. BLÖCKE / ELEMENTE / MODIFIKATOREN (BEM)
+   6. الكتل / العناصر / المعدّلات (BEM)
+   ========================================================================== */
+
+/* ==========================================================================
+   7. ANIMATIONS (انیمیشن‌ها)
+   7. ANIMATIONS (Animations)
+   7. ANIMATIONEN (Animationen)
+   7. الرسوم المتحركة (الحركات)
+   ========================================================================== */
+
+/* ==========================================================================
+   8. MEDIA QUERIES (واکنش‌گرایی)
+   8. MEDIA QUERIES (Responsive Design)
+   8. MEDIA QUERIES (Responsives Design)
+   8. استعلامات الوسائط (التصميم المتجاوب)
+   ========================================================================== */
